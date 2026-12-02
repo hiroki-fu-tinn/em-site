@@ -1,6 +1,6 @@
 {
  "title": "エム（紙上運用）",
- "generated_at": "2026-12-01 18:38 JST",
+ "generated_at": "2026-12-02 16:33 JST",
  "notice": "ここにあるのは仮想のお金の成績です。予測は保証ではありません。",
  "demo_note": null,
  "markets": {
@@ -34,415 +34,398 @@
  "threshold": 0.55,
  "today": {
   "pred_date": {
-   "jp": "2026-12-01",
-   "us": "2026-11-30"
+   "jp": "2026-12-02",
+   "us": "2026-12-01"
   },
   "rows": [
    {
     "market": "jp",
     "ticker": "3861.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.45670563727522856,
+     "p_up": 0.536769264927652,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5695888526461745,
+     "p_up": 0.5958665777426317,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.2561300154792431,
+     "p_up": 0.41109599575307293,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "4005.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.42460839452371,
-     "decided": "hold"
+     "p_up": 0.5517303819800619,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5556772083965519,
+     "p_up": 0.571554618048852,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.2301835586218028,
+     "p_up": 0.36568649609167186,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "4689.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.4370825626537033,
-     "decided": "hold"
+     "p_up": 0.5543199627032821,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5373175678451454,
+     "p_up": 0.5073415126919154,
      "decided": "hold"
     },
     "long": {
-     "p_up": 0.2776251053528114,
+     "p_up": 0.39376238866906016,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "4755.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.38316903964068627,
+     "p_up": 0.5033890565190793,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5802554619436107,
+     "p_up": 0.6132841489758877,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.29889549652287634,
+     "p_up": 0.44362672565244965,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "4902.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.39191446238185107,
+     "p_up": 0.5213541663228088,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5148611510505926,
-     "decided": "hold"
+     "p_up": 0.5763206251252219,
+     "decided": "buy"
     },
     "long": {
-     "p_up": 0.2607222941363928,
+     "p_up": 0.35377980586503854,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "6366.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.3174969941865,
-     "decided": "hold"
-    },
-    "mid": {
-     "p_up": 0.5721465354629525,
+     "p_up": 0.5778691471321794,
      "decided": "buy"
     },
+    "mid": {
+     "p_up": 0.5165347990638472,
+     "decided": "hold"
+    },
     "long": {
-     "p_up": 0.24964748871681333,
+     "p_up": 0.3792640361378246,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "6471.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.41602852957482994,
+     "p_up": 0.5163482148819115,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5926585568156431,
-     "decided": "buy"
+     "p_up": 0.5409603713780363,
+     "decided": "hold"
     },
     "long": {
-     "p_up": 0.22080201068871236,
+     "p_up": 0.34809487221048874,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "6472.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.4030654668930838,
+     "p_up": 0.5248588362466093,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5635157706055417,
+     "p_up": 0.5766537321571165,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.2229772061357283,
+     "p_up": 0.3265020920421353,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "6753.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.34310354292403217,
-     "decided": "hold"
+     "p_up": 0.5725263911117016,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5215850159220747,
+     "p_up": 0.4642693469535552,
      "decided": "hold"
     },
     "long": {
-     "p_up": 0.21278810997668612,
+     "p_up": 0.19187641850946546,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "7201.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.44757498709015564,
+     "p_up": 0.5244761090592479,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5917728645508775,
+     "p_up": 0.5780899789031296,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.2964124428296007,
+     "p_up": 0.35422869559251235,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "7211.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.44352394098552594,
+     "p_up": 0.4340023581449623,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.6232002561088889,
+     "p_up": 0.6016753822897676,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.22909901648419734,
+     "p_up": 0.3162829476780874,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "9432.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.45324420191553166,
-     "decided": "hold"
+     "p_up": 0.562790776323209,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5971513899154678,
+     "p_up": 0.5750712684153593,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.26666875800947554,
+     "p_up": 0.4209255478873439,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "9434.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.4547552854407711,
-     "decided": "hold"
+     "p_up": 0.5772646299174038,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5672020849757967,
+     "p_up": 0.5913369311502247,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.2666453020957602,
+     "p_up": 0.4183592131478097,
      "decided": "hold"
     }
    },
    {
     "market": "jp",
     "ticker": "9501.T",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "short": {
-     "p_up": 0.46463882466583334,
-     "decided": "hold"
+     "p_up": 0.5513000584033693,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.5593662976158619,
+     "p_up": 0.598404098634279,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.19167044628451382,
+     "p_up": 0.29677457062799933,
      "decided": "hold"
     }
    },
    {
     "market": "us",
     "ticker": "AAPL",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.3228767512381666,
+     "p_up": 0.48999281374501125,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.32303851242871134,
+     "p_up": 0.5218932106592338,
      "decided": "hold"
     },
     "long": {
-     "p_up": 0.6521363790028092,
-     "decided": "buy"
-    }
-   },
-   {
-    "market": "us",
-    "ticker": "AMZN",
-    "date": "2026-11-30",
-    "short": {
-     "p_up": 0.45563410907033985,
-     "decided": "hold"
-    },
-    "mid": {
-     "p_up": 0.5097457630384868,
-     "decided": "hold"
-    },
-    "long": {
-     "p_up": 0.6469176244909993,
+     "p_up": 0.5856515548149291,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "BRK-B",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.3441513789114927,
+     "p_up": 0.5010250168643408,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.32786536932474897,
-     "decided": "hold"
+     "p_up": 0.5786121428880374,
+     "decided": "buy"
     },
     "long": {
-     "p_up": 0.6108714499167595,
+     "p_up": 0.6577963603180599,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "GOOGL",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.3662801752593276,
+     "p_up": 0.3294057635843485,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5320855827783391,
+     "p_up": 0.5085310008127027,
      "decided": "hold"
     },
     "long": {
-     "p_up": 0.6236855428431882,
-     "decided": "buy"
+     "p_up": 0.5178469775987116,
+     "decided": "hold"
     }
    },
    {
     "market": "us",
     "ticker": "JPM",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.4682419780084239,
-     "decided": "hold"
+     "p_up": 0.6127477008320494,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.33962896432137163,
-     "decided": "hold"
+     "p_up": 0.5750755226181942,
+     "decided": "buy"
     },
     "long": {
-     "p_up": 0.6240758662372079,
+     "p_up": 0.5605089550821399,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "META",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.4518459353748794,
+     "p_up": 0.3412260051170698,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5221361618884857,
+     "p_up": 0.4543034893369024,
      "decided": "hold"
     },
     "long": {
-     "p_up": 0.7143598988055528,
+     "p_up": 0.5627581404085339,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "MSFT",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.41824434739176636,
-     "decided": "hold"
+     "p_up": 0.5537255472156715,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.34689240828459766,
-     "decided": "hold"
+     "p_up": 0.5796355416033606,
+     "decided": "buy"
     },
     "long": {
-     "p_up": 0.6498364830802382,
+     "p_up": 0.5823025093233349,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "NVDA",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.36076764997030175,
-     "decided": "hold"
+     "p_up": 0.601624546505897,
+     "decided": "buy"
     },
     "mid": {
-     "p_up": 0.737486523823966,
+     "p_up": 0.861685257163251,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.924499995554355,
+     "p_up": 0.9334281667180442,
      "decided": "buy"
     }
    },
    {
     "market": "us",
     "ticker": "TSLA",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.26984082091197686,
+     "p_up": 0.3695729161859977,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.6014783431551144,
+     "p_up": 0.5590818016242212,
      "decided": "buy"
     },
     "long": {
-     "p_up": 0.3952441913518264,
+     "p_up": 0.40236653976365827,
      "decided": "hold"
     }
    },
    {
     "market": "us",
     "ticker": "XOM",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "short": {
-     "p_up": 0.47303424153411405,
+     "p_up": 0.5495509585598635,
      "decided": "hold"
     },
     "mid": {
-     "p_up": 0.5301504552246619,
-     "decided": "hold"
+     "p_up": 0.6175783406363726,
+     "decided": "buy"
     },
     "long": {
-     "p_up": 0.5607810700009735,
+     "p_up": 0.6637082307228303,
      "decided": "buy"
     }
    }
@@ -453,240 +436,240 @@
    "market": "jp",
    "horizon": "long",
    "model": "base_rate",
-   "n": 85,
-   "hit_rate": 0.2235294117647059,
-   "brier": 0.2739237366121446,
-   "base_rate": 0.2235294117647059,
+   "n": 99,
+   "hit_rate": 0.2222222222222222,
+   "brier": 0.27392935683916364,
+   "base_rate": 0.2222222222222222,
    "trade_n": 0,
    "trade_hit": null,
    "avg_trade_ret": null,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "これが基準"
   },
   {
    "market": "jp",
    "horizon": "long",
    "model": "hgb",
-   "n": 85,
-   "hit_rate": 0.49411764705882355,
-   "brier": 0.2673434679312767,
-   "base_rate": 0.2235294117647059,
-   "trade_n": 36,
-   "trade_hit": 0.3333333333333333,
-   "avg_trade_ret": -0.07731499252188243,
+   "n": 99,
+   "hit_rate": 0.46464646464646464,
+   "brier": 0.2862314417599298,
+   "base_rate": 0.2222222222222222,
+   "trade_n": 47,
+   "trade_hit": 0.2765957446808511,
+   "avg_trade_ret": -0.07903138858754885,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準と変わらない"
   },
   {
    "market": "jp",
    "horizon": "long",
    "model": "mean_reversion",
-   "n": 85,
-   "hit_rate": 0.3764705882352941,
-   "brier": 0.28470588235294114,
-   "base_rate": 0.2235294117647059,
-   "trade_n": 68,
-   "trade_hit": 0.25,
-   "avg_trade_ret": -0.08778078346651104,
+   "n": 99,
+   "hit_rate": 0.35353535353535354,
+   "brier": 0.2892929292929293,
+   "base_rate": 0.2222222222222222,
+   "trade_n": 80,
+   "trade_hit": 0.2375,
+   "avg_trade_ret": -0.08551876954997609,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準と変わらない"
   },
   {
    "market": "jp",
    "horizon": "long",
    "model": "momentum",
-   "n": 85,
-   "hit_rate": 0.6235294117647059,
-   "brier": 0.23529411764705882,
-   "base_rate": 0.2235294117647059,
-   "trade_n": 17,
-   "trade_hit": 0.11764705882352941,
-   "avg_trade_ret": -0.10013111584538273,
+   "n": 99,
+   "hit_rate": 0.6464646464646465,
+   "brier": 0.2307070707070707,
+   "base_rate": 0.2222222222222222,
+   "trade_n": 19,
+   "trade_hit": 0.15789473684210525,
+   "avg_trade_ret": -0.09220054736636744,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準と変わらない"
   },
   {
    "market": "jp",
    "horizon": "mid",
    "model": "base_rate",
-   "n": 281,
-   "hit_rate": 0.3416370106761566,
-   "brier": 0.253575781400024,
-   "base_rate": 0.3416370106761566,
+   "n": 295,
+   "hit_rate": 0.3525423728813559,
+   "brier": 0.25334847547033834,
+   "base_rate": 0.3525423728813559,
    "trade_n": 0,
    "trade_hit": null,
    "avg_trade_ret": null,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "これが基準"
   },
   {
    "market": "jp",
    "horizon": "mid",
    "model": "hgb",
-   "n": 281,
-   "hit_rate": 0.4092526690391459,
-   "brier": 0.3032548134555239,
-   "base_rate": 0.3416370106761566,
-   "trade_n": 206,
-   "trade_hit": 0.3786407766990291,
-   "avg_trade_ret": -0.018952022667353154,
+   "n": 295,
+   "hit_rate": 0.4135593220338983,
+   "brier": 0.30125029776041895,
+   "base_rate": 0.3525423728813559,
+   "trade_n": 218,
+   "trade_hit": 0.38990825688073394,
+   "avg_trade_ret": -0.017929194380685125,
    "paper_pnl_pct": 5.386946713256844,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準と変わらない"
   },
   {
    "market": "jp",
    "horizon": "mid",
    "model": "mean_reversion",
-   "n": 281,
-   "hit_rate": 0.48398576512455516,
-   "brier": 0.263202846975089,
-   "base_rate": 0.3416370106761566,
-   "trade_n": 187,
-   "trade_hit": 0.3689839572192513,
-   "avg_trade_ret": -0.020838541847537362,
+   "n": 295,
+   "hit_rate": 0.488135593220339,
+   "brier": 0.26237288135593223,
+   "base_rate": 0.3525423728813559,
+   "trade_n": 201,
+   "trade_hit": 0.38308457711442784,
+   "avg_trade_ret": -0.019221431102036262,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準に勝っている"
   },
   {
    "market": "jp",
    "horizon": "mid",
    "model": "momentum",
-   "n": 281,
-   "hit_rate": 0.5160142348754448,
-   "brier": 0.256797153024911,
-   "base_rate": 0.3416370106761566,
+   "n": 295,
+   "hit_rate": 0.511864406779661,
+   "brier": 0.2576271186440678,
+   "base_rate": 0.3525423728813559,
    "trade_n": 94,
    "trade_hit": 0.2872340425531915,
    "avg_trade_ret": -0.028403900426925373,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準に勝っている"
   },
   {
    "market": "jp",
    "horizon": "short",
    "model": "base_rate",
-   "n": 323,
-   "hit_rate": 0.6191950464396285,
-   "brier": 0.24633424706050538,
-   "base_rate": 0.38080495356037153,
+   "n": 337,
+   "hit_rate": 0.6172106824925816,
+   "brier": 0.24639600835251926,
+   "base_rate": 0.3827893175074184,
    "trade_n": 0,
    "trade_hit": null,
    "avg_trade_ret": null,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "これが基準"
   },
   {
    "market": "jp",
    "horizon": "short",
    "model": "hgb",
-   "n": 323,
-   "hit_rate": 0.5294117647058824,
-   "brier": 0.2579128732227973,
-   "base_rate": 0.38080495356037153,
+   "n": 337,
+   "hit_rate": 0.5311572700296736,
+   "brier": 0.2572456981552972,
+   "base_rate": 0.3827893175074184,
    "trade_n": 104,
    "trade_hit": 0.4519230769230769,
    "avg_trade_ret": 0.00041103478858198526,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準に負けている"
   },
   {
    "market": "jp",
    "horizon": "short",
    "model": "mean_reversion",
-   "n": 323,
-   "hit_rate": 0.47678018575851394,
-   "brier": 0.26464396284829717,
-   "base_rate": 0.38080495356037153,
-   "trade_n": 224,
-   "trade_hit": 0.39732142857142855,
-   "avg_trade_ret": -0.0047838860511297,
+   "n": 337,
+   "hit_rate": 0.4807121661721068,
+   "brier": 0.26385756676557864,
+   "base_rate": 0.3827893175074184,
+   "trade_n": 228,
+   "trade_hit": 0.3991228070175439,
+   "avg_trade_ret": -0.004841348174634213,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準に負けている"
   },
   {
    "market": "jp",
    "horizon": "short",
    "model": "momentum",
-   "n": 323,
-   "hit_rate": 0.5232198142414861,
-   "brier": 0.2553560371517028,
-   "base_rate": 0.38080495356037153,
-   "trade_n": 99,
-   "trade_hit": 0.3434343434343434,
-   "avg_trade_ret": -0.002284801755431485,
+   "n": 337,
+   "hit_rate": 0.5192878338278932,
+   "brier": 0.2561424332344213,
+   "base_rate": 0.3827893175074184,
+   "trade_n": 109,
+   "trade_hit": 0.3486238532110092,
+   "avg_trade_ret": -0.0032523880188615,
    "paper_pnl_pct": null,
-   "index_ret": -0.040567094460541187,
+   "index_ret": -0.03616575264149746,
    "verdict": "基準に負けている"
   },
   {
    "market": "us",
    "horizon": "long",
    "model": "base_rate",
-   "n": 70,
-   "hit_rate": 0.3,
-   "brier": 0.2929037569388051,
-   "base_rate": 0.3,
-   "trade_n": 70,
-   "trade_hit": 0.3,
-   "avg_trade_ret": -0.060853299234681135,
+   "n": 79,
+   "hit_rate": 0.3291139240506329,
+   "brier": 0.2877846360415513,
+   "base_rate": 0.3291139240506329,
+   "trade_n": 79,
+   "trade_hit": 0.3291139240506329,
+   "avg_trade_ret": -0.05592672831208995,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "これが基準"
   },
   {
    "market": "us",
    "horizon": "long",
    "model": "hgb",
-   "n": 70,
-   "hit_rate": 0.4142857142857143,
-   "brier": 0.2886522487620337,
-   "base_rate": 0.3,
-   "trade_n": 43,
-   "trade_hit": 0.32558139534883723,
-   "avg_trade_ret": -0.047705412651261124,
+   "n": 79,
+   "hit_rate": 0.4177215189873418,
+   "brier": 0.28612658729105944,
+   "base_rate": 0.3291139240506329,
+   "trade_n": 48,
+   "trade_hit": 0.3541666666666667,
+   "avg_trade_ret": -0.040706642781079654,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
    "market": "us",
    "horizon": "long",
    "model": "mean_reversion",
-   "n": 70,
-   "hit_rate": 0.45714285714285713,
-   "brier": 0.26857142857142857,
-   "base_rate": 0.3,
-   "trade_n": 37,
-   "trade_hit": 0.2702702702702703,
-   "avg_trade_ret": -0.07118528314456682,
+   "n": 79,
+   "hit_rate": 0.45569620253164556,
+   "brier": 0.2688607594936709,
+   "base_rate": 0.3291139240506329,
+   "trade_n": 43,
+   "trade_hit": 0.3023255813953488,
+   "avg_trade_ret": -0.06571185835640216,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
    "market": "us",
    "horizon": "long",
    "model": "momentum",
-   "n": 70,
-   "hit_rate": 0.5428571428571428,
-   "brier": 0.2514285714285714,
-   "base_rate": 0.3,
-   "trade_n": 33,
-   "trade_hit": 0.3333333333333333,
-   "avg_trade_ret": -0.0492689536387487,
+   "n": 79,
+   "hit_rate": 0.5443037974683544,
+   "brier": 0.25113924050632913,
+   "base_rate": 0.3291139240506329,
+   "trade_n": 36,
+   "trade_hit": 0.3611111111111111,
+   "avg_trade_ret": -0.044238934092494846,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
@@ -701,7 +684,7 @@
    "trade_hit": 0.40588235294117647,
    "avg_trade_ret": -0.019868566866499186,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "これが基準"
   },
   {
@@ -716,7 +699,7 @@
    "trade_hit": 0.4603174603174603,
    "avg_trade_ret": -0.012370117536636678,
    "paper_pnl_pct": -5.649450001532412,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
@@ -731,7 +714,7 @@
    "trade_hit": 0.4634146341463415,
    "avg_trade_ret": -0.010743338679224449,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準に勝っている"
   },
   {
@@ -746,67 +729,67 @@
    "trade_hit": 0.3229166666666667,
    "avg_trade_ret": -0.02560331727279878,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
    "market": "us",
    "horizon": "short",
    "model": "base_rate",
-   "n": 249,
-   "hit_rate": 0.40963855421686746,
-   "brier": 0.25338488891292826,
-   "base_rate": 0.40963855421686746,
+   "n": 258,
+   "hit_rate": 0.4108527131782946,
+   "brier": 0.2533330718315376,
+   "base_rate": 0.4108527131782946,
    "trade_n": 0,
    "trade_hit": null,
    "avg_trade_ret": null,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "これが基準"
   },
   {
    "market": "us",
    "horizon": "short",
    "model": "hgb",
-   "n": 249,
-   "hit_rate": 0.43775100401606426,
-   "brier": 0.281267843600704,
-   "base_rate": 0.40963855421686746,
+   "n": 258,
+   "hit_rate": 0.4418604651162791,
+   "brier": 0.28137956906534844,
+   "base_rate": 0.4108527131782946,
    "trade_n": 110,
    "trade_hit": 0.38181818181818183,
    "avg_trade_ret": -0.004979545248633192,
    "paper_pnl_pct": -8.582344499960652,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   },
   {
    "market": "us",
    "horizon": "short",
    "model": "mean_reversion",
-   "n": 249,
-   "hit_rate": 0.5381526104417671,
-   "brier": 0.25236947791164666,
-   "base_rate": 0.40963855421686746,
+   "n": 258,
+   "hit_rate": 0.5387596899224806,
+   "brier": 0.2522480620155039,
+   "base_rate": 0.4108527131782946,
    "trade_n": 141,
    "trade_hit": 0.45390070921985815,
    "avg_trade_ret": -0.004103710887958005,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準に勝っている"
   },
   {
    "market": "us",
    "horizon": "short",
    "model": "momentum",
-   "n": 249,
-   "hit_rate": 0.46184738955823296,
-   "brier": 0.2676305220883534,
-   "base_rate": 0.40963855421686746,
-   "trade_n": 108,
-   "trade_hit": 0.35185185185185186,
-   "avg_trade_ret": -0.004372468554490038,
+   "n": 258,
+   "hit_rate": 0.46124031007751937,
+   "brier": 0.2677519379844961,
+   "base_rate": 0.4108527131782946,
+   "trade_n": 117,
+   "trade_hit": 0.358974358974359,
+   "avg_trade_ret": -0.0038949780919443036,
    "paper_pnl_pct": null,
-   "index_ret": -0.047693551194171624,
+   "index_ret": -0.03998273415145215,
    "verdict": "基準と変わらない"
   }
  ],
@@ -816,8 +799,8 @@
    "currency": "JPY",
    "start_cash": 100000.0,
    "cash": 7899.557324218782,
-   "holdings_value": 97489.99938964844,
-   "equity": 105389.55671386722,
+   "holdings_value": 97260.00213623047,
+   "equity": 105159.55946044925,
    "realized_pnl": 5386.946713256844,
    "paper_pnl_pct": 5.386946713256844,
    "trade_n": 3,
@@ -829,8 +812,8 @@
      "qty": 200,
      "entry_date": "2026-11-10",
      "entry_price": 238.9386969451904,
-     "last_close": 234.6999969482422,
-     "unrealized": -847.7399993896427
+     "last_close": 234.60000610351562,
+     "unrealized": -867.7381683349552
     },
     {
      "ticker": "9432.T",
@@ -838,8 +821,8 @@
      "qty": 300,
      "entry_date": "2026-11-10",
      "entry_price": 165.66549999999998,
-     "last_close": 168.5,
-     "unrealized": 850.3500000000059
+     "last_close": 167.8000030517578,
+     "unrealized": 640.3509155273497
     }
    ],
    "pending": [],
@@ -939,6 +922,10 @@
     {
      "date": "2026-12-01",
      "equity": 105389.55671386722
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 105159.55946044925
     }
    ]
   },
@@ -946,9 +933,9 @@
    "name": "米国株",
    "currency": "USD",
    "start_cash": 700.0,
-   "cash": 440.2927493361213,
-   "holdings_value": 161.5,
-   "equity": 601.7927493361212,
+   "cash": 282.93851902342294,
+   "holdings_value": 318.7799987792969,
+   "equity": 601.7185178027198,
    "realized_pnl": -99.62256151045146,
    "paper_pnl_pct": -14.231794501493066,
    "trade_n": 25,
@@ -960,19 +947,20 @@
      "qty": 1,
      "entry_date": "2026-11-27",
      "entry_price": 159.92476438903807,
-     "last_close": 161.5,
-     "unrealized": 1.5752356109619257
-    }
-   ],
-   "pending": [
+     "last_close": 162.11000061035156,
+     "unrealized": 2.185236221313488
+    },
     {
      "ticker": "NVDA",
      "horizon": "mid",
      "qty": 1,
      "entry_date": "2026-12-01",
-     "p_up": 0.737486523823966
+     "entry_price": 157.19703327941892,
+     "last_close": 156.6699981689453,
+     "unrealized": -0.5270351104736051
     }
    ],
+   "pending": [],
    "curve": [
     {
      "date": "2026-10-23",
@@ -1073,262 +1061,266 @@
     {
      "date": "2026-11-30",
      "equity": 601.7927493361212
+    },
+    {
+     "date": "2026-12-01",
+     "equity": 601.7185178027198
     }
    ]
   }
  },
  "recent": [
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "3861.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5159040971253955,
-   "outcome_ret": -0.013679216492850865,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.45670563727522856,
+   "outcome_ret": 0.002142842610677098,
+   "outcome_up": 1,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "4005.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.43092052998622704,
-   "outcome_ret": 0.0033375179889156836,
-   "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.42460839452371,
+   "outcome_ret": -0.005549870929149492,
+   "outcome_up": 0,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "4689.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5085355268479622,
-   "outcome_ret": -0.0052254928260954125,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.4370825626537033,
+   "outcome_ret": 0.016371340138972457,
+   "outcome_up": 1,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "4755.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.42923918246609677,
-   "outcome_ret": -0.01136574190106554,
+   "p_up": 0.38316903964068627,
+   "outcome_ret": -0.03231660890969246,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "4902.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.44372615509643226,
-   "outcome_ret": 0.012945636799366778,
+   "p_up": 0.39191446238185107,
+   "outcome_ret": 0.004856137063005805,
    "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "6366.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.45879590845257767,
-   "outcome_ret": -0.009771986970684043,
+   "p_up": 0.3174969941865,
+   "outcome_ret": -0.02898550724637683,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "6471.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5268419372850638,
-   "outcome_ret": 0.007262098834087016,
-   "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.41602852957482994,
+   "outcome_ret": -0.005684236225328987,
+   "outcome_up": 0,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "6472.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.47368846182608193,
-   "outcome_ret": 0.016455734832377278,
-   "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.4030654668930838,
+   "outcome_ret": -0.024198426655488547,
+   "outcome_up": 0,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "6753.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5082287088714508,
-   "outcome_ret": -0.05032822757111599,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.34310354292403217,
+   "outcome_ret": 0.0071428571428571175,
+   "outcome_up": 1,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "7201.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.47616425832667936,
-   "outcome_ret": 0.027221218174031225,
-   "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.44757498709015564,
+   "outcome_ret": -0.07246921281523899,
+   "outcome_up": 0,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "7211.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5015785560200888,
-   "outcome_ret": -0.019641667702497534,
+   "p_up": 0.44352394098552594,
+   "outcome_ret": -0.007916451017529025,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "9432.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5095929711926236,
-   "outcome_ret": -0.007633605569359325,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.45324420191553166,
+   "outcome_ret": 0.00238954103857858,
+   "outcome_up": 1,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "9434.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5174249436973425,
-   "outcome_ret": -0.009361689141456075,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "p_up": 0.4547552854407711,
+   "outcome_ret": 0.0008532944208163862,
+   "outcome_up": 1,
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-12-01",
    "market": "jp",
    "ticker": "9501.T",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.4529726002328016,
-   "outcome_ret": -0.009126169544611984,
+   "p_up": 0.46463882466583334,
+   "outcome_ret": -0.017187527247837564,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-11-30",
    "market": "us",
    "ticker": "AAPL",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5357628851953224,
-   "outcome_ret": -0.014064859948917818,
-   "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
-  },
-  {
-   "pred_date": "2026-11-27",
-   "market": "us",
-   "ticker": "AMZN",
-   "horizon": "short",
-   "model": "hgb",
-   "p_up": 0.5714002108073796,
-   "outcome_ret": 0.007986239329428768,
+   "p_up": 0.3228767512381666,
+   "outcome_ret": 0.0005698515986103381,
    "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-11-30",
    "market": "us",
    "ticker": "BRK-B",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5717259074381139,
-   "outcome_ret": -0.011620500381739007,
+   "p_up": 0.3441513789114927,
+   "outcome_ret": -0.0006445960302963183,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-11-30",
    "market": "us",
    "ticker": "GOOGL",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5441043832898624,
-   "outcome_ret": 0.05997275270952285,
+   "p_up": 0.3662801752593276,
+   "outcome_ret": 0.015882699399538902,
    "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-11-30",
    "market": "us",
    "ticker": "JPM",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.5039201702290395,
-   "outcome_ret": -0.010985353735694536,
+   "p_up": 0.4682419780084239,
+   "outcome_ret": -0.0025543702948467306,
    "outcome_up": 0,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
   },
   {
-   "pred_date": "2026-11-27",
+   "pred_date": "2026-11-30",
    "market": "us",
    "ticker": "META",
    "horizon": "short",
    "model": "hgb",
-   "p_up": 0.6077616617528776,
-   "outcome_ret": 0.004184889022021965,
+   "p_up": 0.4518459353748794,
+   "outcome_ret": 0.022276557010410647,
    "outcome_up": 1,
-   "settled_at": "2026-12-01 18:38:44"
+   "settled_at": "2026-12-02 16:33:17"
+  },
+  {
+   "pred_date": "2026-11-30",
+   "market": "us",
+   "ticker": "MSFT",
+   "horizon": "short",
+   "model": "hgb",
+   "p_up": 0.41824434739176636,
+   "outcome_ret": -0.018253141773089565,
+   "outcome_up": 0,
+   "settled_at": "2026-12-02 16:33:17"
   }
  ],
  "runs": [
   {
-   "id": 377,
-   "at": "2026-12-01 18:38:45",
+   "id": 385,
+   "at": "2026-12-02 16:33:17",
    "command": "score",
    "note": "rows=24"
   },
   {
-   "id": 376,
-   "at": "2026-12-01 18:38:45",
+   "id": 384,
+   "at": "2026-12-02 16:33:17",
    "command": "predict",
-   "note": "n=288 reserved=1"
+   "note": "n=276 reserved=0"
   },
   {
-   "id": 375,
-   "at": "2026-12-01 18:38:44",
+   "id": 383,
+   "at": "2026-12-02 16:33:17",
    "command": "settle",
-   "note": "filled=1 closed=1 settled=340"
+   "note": "filled=1 closed=0 settled=240"
   },
   {
-   "id": 374,
-   "at": "2026-12-01 18:38:44",
+   "id": 382,
+   "at": "2026-12-02 16:33:17",
    "command": "fetch",
-   "note": "rows=780 full= missing="
+   "note": "rows=700 full= missing=AMZN"
   },
   {
-   "id": 373,
-   "at": "2026-11-28 08:27:45",
-   "command": "run",
-   "note": "ok jp=2026-11-27 us=2026-11-27"
+   "id": 381,
+   "at": "2026-12-02 07:56:12",
+   "command": "fetch",
+   "note": "rows=404 full= missing=AAPL,MSFT,NVDA,AMZN,GOOGL,META,TSLA,JPM,XOM,BRK-B,^GSPC"
   }
  ]
 }
